@@ -6,9 +6,9 @@
 
 ## 시연 영상
 
-[![얼리버드 시연 영상](docs/demo.gif)](https://github.com/DaeHyuk-kang/beadv7_7_earlybird_BE/releases/download/demo/earlybird-demo.mp4)
+[![얼리버드 시연 영상](docs/demo.gif)](https://youtu.be/uOmnZXpffyw)
 
-주요 장면 미리보기입니다. 누르면 영상(MP4, 약 7분, 209MB)을 내려받습니다.
+주요 장면 미리보기입니다. 누르면 [YouTube에서 전체 영상](https://youtu.be/uOmnZXpffyw)(약 7분)을 볼 수 있습니다.
 
 ## 팀원
 
